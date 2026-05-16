@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Molokwane Dental Clinic — Tzaneen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <strong>Dr Molokwane Inc.</strong>
+    <span>Dental Clinic · Tzaneen</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book Appointment</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#contact" onclick="toggleMenu()" style="color:var(--sky)">Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">Dental Clinic · Tzaneen</span>
+    <h1>Your Smile,<br>Our <em>Priority</em></h1>
+    <p class="hero-sub">
+      Professional and caring dental services for individuals and families. Visit us for trusted dental care in Tzaneen.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-navy">Book an Appointment</a>
+      <a href="#services" class="btn-outline">Our Services</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-img"></div>
+
+    <div class="hero-card">
+      <div class="hero-card-icon">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </div>
+      <div>
+        <strong>4.0</strong>
+        <span>Google Rating</span>
+      </div>
+    </div>
+
+    <div class="hero-rating">
+      <div class="stars">★★★★☆</div>
+      <strong>4.0</strong>
+      <span>Google Rating</span>
+    </div>
+  </div>
+</section>
+
+<!-- INFO BAR -->
+<div class="info-bar">
+  <div class="info-item">
+    <strong>Hours</strong>
+    <span>Open · Closes 8pm</span>
+  </div>
+  <div class="info-item">
+    <strong>Address</strong>
+    <span>5 Skirving St, Arbor Park, Tzaneen, 0850</span>
+  </div>
+  <div class="info-item">
+    <strong>Phone</strong>
+    <span>061 442 3863</span>
+  </div>
+  <div class="info-item">
+    <strong>Appointments</strong>
+    <span>Walk-ins welcome</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="services-header">
+    <div>
+      <span class="sec-tag">What We Offer</span>
+      <h2 class="sec-h2">Our <em>Services</em></h2>
+    </div>
+  </div>
+
+  <section>
+  <div class="services-grid">
+    <!-- Card 1 -->
+    <div class="service-card">
+      <h3>General Dentistry</h3>
+      <p>Comprehensive oral exams, professional cleanings, and preventative care.</p>
+    </div>
+    <!-- Card 2 -->
+    <div class="service-card">
+      <h3>Teeth Whitening</h3>
+      <p>Professional brightening treatments to restore your smile’s natural sparkle.</p>
+    </div>
+    <!-- Card 3 -->
+    <div class="service-card">
+      <h3>Restorative Care</h3>
+      <p>Durable fillings, crowns, and bridges to repair and strengthen damaged teeth.</p>
+    </div>
+    <!-- Card 4 -->
+    <div class="service-card">
+      <h3>Root Canal Therapy</h3>
+      <p>Expert treatment to save infected teeth and eliminate dental pain.</p>
+    </div>
+    <!-- Card 5 -->
+    <div class="service-card">
+      <h3>Emergency Dental</h3>
+      <p>Prompt care for toothaches, broken teeth, and urgent oral health issues.</p>
+    </div>
+    <!-- Card 6 -->
+    <div class="service-card">
+      <h3>Pediatric Dentistry</h3>
+      <p>Gentle and friendly dental check-ups specifically designed for children.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-inner">
+    <div class="about-img-wrap">
+      <div class="about-img"></div>
+      <div class="about-accent"></div>
+    </div>
+
+    <div class="about-text">
+      <span class="sec-tag">About the Clinic</span>
+      <h2 class="sec-h2">Trusted <em>Dental Care</em><br>in Tzaneen</h2>
+
+      <p>
+        Dr Molokwane Inc Dental Clinic provides modern, patient-focused oral healthcare in a professional and welcoming environment. 
+        We are dedicated to enhancing the dental health and smiles of the Tzaneen community.
+      </p>
+
+      <p>
+        From routine maintenance to advanced restorative procedures, 
+        our team ensures personalized attention and expert care for your long-term dental wellbeing.
+      </p>
+
+      <div class="about-points">
+        <div class="point"><div class="point-dot"></div>Qualified Oral Surgeons</div>
+        <div class="point"><div class="point-dot"></div>Patient-Centered Care</div>
+        <div class="point"><div class="point-dot"></div>Walk-ins Welcome</div>
+        <div class="point"><div class="point-dot"></div>Modern Dental Tech</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="process-header">
+    <span class="sec-tag">How It Works</span>
+    <h2 class="sec-h2">Your Journey to a <em>Healthier Smile</em></h2>
+  </div>
+
+  <div class="process-grid">
+    <div class="process-step">
+      <div class="step-num">1</div>
+      <h3>Check-In</h3>
+      <p>Visit our clinic or call to schedule a convenient appointment time.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">2</div>
+      <h3>Dental Exam</h3>
+      <p>Discuss your concerns and undergo a thorough clinical assessment.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">3</div>
+      <h3>Treatment Plan</h3>
+      <p>Receive specialized dental care tailored to your specific needs.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">4</div>
+      <h3>Oral Maintenance</h3>
+      <p>Get professional advice and follow-up care to keep your smile healthy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact">
+    <div class="contact-info">
+      <span class="sec-tag">Get In Touch</span>
+      <h2 class="sec-h2">Visit <em>Our Practice</em></h2>
+
+      <div class="contact-rows">
+        <div class="contact-row">
+          <strong>Address</strong>
+          <span>Tzaneen CBD, 0850</span>
+        </div>
+        <div class="contact-row">
+          <strong>Phone</strong>
+          <span>015 307 3838</span>
+        </div>
+        <div class="contact-row">
+          <strong>Hours</strong>
+          <span>Mon - Fri: 08:00 - 17:00 · Sat: By Appointment</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <strong>Dr Molokwane Inc Dental Clinic</strong> · Professional Oral Health · Tzaneen</p>
+</footer>
